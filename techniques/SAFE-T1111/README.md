@@ -3,7 +3,6 @@
 ## Overview
 **Tactic**: Execution (ATK-TA0002)  
 **Technique ID**: SAFE-T1111  
-**Severity**: Critical  
 **First Observed**: August 2025 (Nx malicious package incident)  
 **Last Updated**: 2025-08-27
 
